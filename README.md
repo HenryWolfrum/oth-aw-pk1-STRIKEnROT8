@@ -161,8 +161,5 @@ Dozent:          Prof. Dr.-Ing. Thomas Nierhoff
 Semester:        Wintersemester 2024/25
 Institution:     OTH Amberg-Weiden
 
-
-================================================================================
-Entwickelt als benotete Aufgabe für "Programmieren 1 (Python)"
-Henry Wolfrum - Wintersemester 2024/25
+## Entwickelt als benotete Aufgabe für "Programmieren 1 (Python)"
 ================================================================================
